@@ -1,0 +1,5 @@
+openai
+docling
+pydantic
+python-dotenv
+rich
